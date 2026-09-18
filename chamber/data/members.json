@@ -1,0 +1,65 @@
+[
+  {
+    "name": "SMART HOUSE",
+    "address": "Rue du Commerce, Lokossa, Bénin",
+    "phone": "+229 59000398",
+    "website": "https://smarthousebenin.com",
+    "image": "smarthouse.jpg",
+    "membership": 3,
+    "description": "Technology and accessories store in Lokossa."
+  },
+  {
+    "name": "Pharmacie du Peuple",
+    "address": "Avenue de l'Indépendance, Lokossa, Bénin",
+    "phone": "+229 97 00 00 02",
+    "website": "https://pharmacieduperuple.bj",
+    "image": "pharmacie.jpg",
+    "membership": 2,
+    "description": "Full-service pharmacy serving Lokossa and surroundings."
+  },
+  {
+    "name": "Hôtel Le Bénin",
+    "address": "Boulevard Central, Lokossa, Bénin",
+    "phone": "+229 97 00 00 03",
+    "website": "https://hotellebenin.bj",
+    "image": "hotel.jpg",
+    "membership": 3,
+    "description": "Premier hotel and conference center in Lokossa."
+  },
+  {
+    "name": "Agence BTP Lokossa",
+    "address": "Quartier Administratif, Lokossa, Bénin",
+    "phone": "+229 97 00 00 04",
+    "website": "https://btplokossa.bj",
+    "image": "btp.jpg",
+    "membership": 2,
+    "description": "Building and construction services in the Mono region."
+  },
+  {
+    "name": "Supermarché Central",
+    "address": "Place du Marché, Lokossa, Bénin",
+    "phone": "+229 97 00 00 05",
+    "website": "https://supermarchecentral.bj",
+    "image": "supermarche.jpg",
+    "membership": 1,
+    "description": "Your one-stop shop for groceries and household goods."
+  },
+  {
+    "name": "Cabinet Médical du Mono",
+    "address": "Rue de la Santé, Lokossa, Bénin",
+    "phone": "+229 97 00 00 06",
+    "website": "https://cabinetmono.bj",
+    "image": "cabinet.jpg",
+    "membership": 2,
+    "description": "Quality healthcare services for families in Lokossa."
+  },
+  {
+    "name": "École Privée Excellence",
+    "address": "Quartier Résidentiel, Lokossa, Bénin",
+    "phone": "+229 97 00 00 07",
+    "website": "https://ecoleexcellence.bj",
+    "image": "ecole.jpg",
+    "membership": 1,
+    "description": "Private school offering quality education from kindergarten to high school."
+  }
+]

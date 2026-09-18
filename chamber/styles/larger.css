@@ -1,0 +1,49 @@
+@media screen and (min-width: 640px) {
+  /* HEADER */
+  header {
+    grid-template-columns: 60px auto;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  /* NAVIGATION */
+  .navigation {
+    display: block;
+    background-color: #002244;
+  }
+
+  .navigation ul {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0 1rem;
+  }
+
+  .navigation ul li a {
+    border-bottom: none;
+    padding: 0.8rem 1rem;
+  }
+
+  .navigation ul li a:hover {
+    background-color: transparent;
+    color: #F0C040;
+    text-decoration: underline;
+  }
+
+  /* GRID VIEW */
+  .grid-view {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  /* GRID VIEW */
+  .grid-view {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .site-title {
+    font-size: 1.3rem;
+  }
+}

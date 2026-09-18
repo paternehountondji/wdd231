@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lokossa Chamber of Commerce - Member Directory - Businesses in Lokossa, Benin, West Africa.">
+  <meta name="author" content="Paterne Hountondji">
+  <link rel="icon" href="images/favicon.ico">
+  <meta property="og:title" content="Lokossa Chamber of Commerce - Member Directory">
+  <meta property="og:description" content="Discover the businesses and members of the Lokossa Chamber of Commerce in Benin, West Africa.">
+  <meta property="og:image" content="https://paternehountondji.github.io/wdd231/chamber/images/lokossa.jpg">
+  <meta property="og:url" content="https://paternehountondji.github.io/wdd231/chamber/directory.html">
+  <meta property="og:type" content="website">
+  <title>Directory | Lokossa Chamber of Commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/directory.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Lokossa Chamber of Commerce Logo" width="60" height="60">
+    <div class="header-text">
+      <span class="site-title">Lokossa Chamber of Commerce</span>
+      <span class="site-subtitle">Benin, West Africa</span>
+    </div>
+    <button id="nav-button" class="hamburger" aria-label="navigation"></button>
+  </header>
+
+  <nav id="nav-bar" class="navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li class="current"><a href="directory.html">Directory</a></li>
+      <li><a href="join.html">Join</a></li>
+      <li><a href="discover.html">Discover</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="view-controls">
+      <button id="grid-view" title="Grid View" aria-label="Grid View">&#9783;</button>
+      <button id="list-view" title="List View" aria-label="List View">&#9776;</button>
+    </div>
+    <section id="directory-container" class="grid-view"></section>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <p>Lokossa Chamber of Commerce</p>
+      <p>Lokossa, Mono, Benin</p>
+      <p>contact@lokossachamber.bj</p>
+    </div>
+    <div class="footer-dev">
+      <p>Paterne Hountondji | WDD 231</p>
+      <p id="lastModified"></p>
+    </div>
+    <p>&copy;<span id="currentYear"></span> Lokossa Chamber of Commerce</p>
+  </footer>
+</body>
+</html>

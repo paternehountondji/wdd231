@@ -4,40 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Home page">
-    <meta name="author" content="Paterne Hountondji" >
-
-    <link rel="icon" type="image/png" href="images/profile.webp">
-    
-    
-    <meta property="og:title" content="Home | Paterne Hountondji" >
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" >
-
-    <title>Home | Paterne Hountondji</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" >
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
-    <link href="https://fonts.googleapis.com/css2?family=Barlow&family=Lato&display=swap" rel="stylesheet" >
-    <link rel="stylesheet" href="styles/normalize.css" >
-    <link rel="stylesheet" href="styles/index.css" >
-    <script src="scripts/index.js" defer></script>
+    <meta name="description" content="WDD 231 Frontend Web Development I course home page for Paterne Hountondji, software development student at BYU-Idaho from Benin, West Africa.">
+    <meta name="author" content="Paterne Hountondji">
+    <link rel="icon" href="favicon.ico">
+    <meta property="og:title" content="Home | Paterne Hountondji | WDD 231">
+    <meta property="og:description" content="WDD 231 Frontend Web Development I course home page for Paterne Hountondji, software development student at BYU-Idaho from Benin, West Africa.">
+    <meta property="og:image" content="https://paternehountondji.github.io/wdd231/images/paterne.jpg">
+    <meta property="og:url" content="https://paternehountondji.github.io/wdd231/">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Home | Paterne Hountondji | WDD 231">
+    <meta name="twitter:description" content="WDD 231 Frontend Web Development I course home page for Paterne Hountondji, software development student at BYU-Idaho from Benin, West Africa.">
+    <title>Home | Paterne Hountondji | WDD 231</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow&family=Lato&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/main.js" defer></script>
 </head>
 
 <body>
     <header>
         <div class="contenedor">
-            <img class="avatar" src="images/profile.webp" alt="Paterne Hountondji profile" >
+            <img class="avatar" src="images/profile.webp" alt="Paterne Hountondji profile">
         </div>
-        <h1>WDD231 Frontend Development 1| Paterne Hountondji</h1>
-        
+        <h1>WDD231 Frontend Development 1 | Paterne Hountondji</h1>
         <button id="menu" title="Menu" onclick="toggleMobileMenu()"></button>
     </header>
 
     <nav>
         <ul id="navMenu">
-            <li><a class="active" href="/index.html">Home</a></li>
-            <li><a class="active" href="./chamber/index.html">Chamber Project</a></li>
-            <li><a href="./final/index.html">Final Project</a></li>
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="chamber/index.html">Chamber Project</a></li>
+            <li><a href="final/index.html">Final Project</a></li>
         </ul>
     </nav>
 
@@ -54,9 +55,9 @@
         <section class="country-box">
             <h2>Student Photo</h2>
             <picture>
-                <source media="(min-width: 1024px)" srcset="images/paterne.jpg" />
-                <source media="(min-width: 768px)" srcset="images/paterne.jpg" />
-                <img src="images/paterne.jpg" alt="Profile  for Paterne Hountondji" width="300" height="225" >
+                <source media="(min-width: 1024px)" srcset="images/paterne.jpg">
+                <source media="(min-width: 768px)" srcset="images/paterne.jpg">
+                <img src="images/paterne.jpg" alt="Profile for Paterne Hountondji" width="300" height="225">
             </picture>
             <p>Paterne Hountondji</p>
         </section>
@@ -71,29 +72,23 @@
             <div class="boxcertificate01 boxCourse"></div>
             <dialog id="courses-details"></dialog>
             <p id="totalCreditsCert01">Total Credits for Certificate 1: 0</p>
-
-       
-            <div class="social-links">
-                <a href="#" target="_blank">
-                    <img src="images/linkedin.png" alt="Linkedin icon" >
-                </a>
-                <a href="#" target="_blank">
-                    <img src="images/github.png" alt="GitHub icon" >
-                </a>
-                <a href="#" target="_blank">
-                    <img src="images/x.png" alt="X icon" >
-                </a>
-            </div>
-   
         </section>
     </main>
 
     <footer>
-        <p>
-            &copy;<span id="currentyear">Lorem</span> Paterne Hountondji |
-            Benin
-        </p>
-        <p id="lastModified">Lorem ipsum</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/paterne-hountondji" target="_blank">
+                <img src="images/linkedin.png" alt="Linkedin icon">
+            </a>
+            <a href="https://github.com/paternehountondji" target="_blank">
+                <img src="images/github.png" alt="GitHub icon">
+            </a>
+            <a href="#" target="_blank">
+                <img src="images/x.png" alt="X icon">
+            </a>
+        </div>
+        <p>&copy;<span id="currentyear"></span> Paterne Hountondji | Benin</p>
+        <p id="lastModified"></p>
     </footer>
 </body>
 
