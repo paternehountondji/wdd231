@@ -494,3 +494,242 @@ footer p {
 .spotlight-card a:hover {
   color: #F0C040;
 }
+/* JOIN PAGE */
+.join-main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.form-section h1 {
+  font-family: 'Merriweather', serif;
+  color: #003366;
+  margin-bottom: 0.5rem;
+}
+
+.form-section p {
+  margin-bottom: 1rem;
+  color: #666;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-weight: bold;
+  color: #003366;
+}
+
+form input,
+form select,
+form textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: 'Lato', sans-serif;
+  width: 100%;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #003366;
+  box-shadow: 0 0 4px rgba(0,51,102,0.3);
+}
+
+form input[type="submit"] {
+  background-color: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 0.8rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+form input[type="submit"]:hover {
+  background-color: #F0C040;
+  color: #003366;
+}
+
+/* MEMBERSHIP CARDS */
+.membership-cards h2 {
+  font-family: 'Merriweather', serif;
+  color: #003366;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.membership-card {
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  animation: slideIn 0.5s ease forwards;
+  opacity: 0;
+}
+
+.membership-card:nth-child(1) { animation-delay: 0.1s; }
+.membership-card:nth-child(2) { animation-delay: 0.3s; }
+.membership-card:nth-child(3) { animation-delay: 0.5s; }
+.membership-card:nth-child(4) { animation-delay: 0.7s; }
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.np-card {
+  background-color: #e8f5e9;
+  border-top: 4px solid #4caf50;
+}
+
+.bronze-card {
+  background-color: #fff3e0;
+  border-top: 4px solid #cd7f32;
+}
+
+.silver-card {
+  background-color: #f5f5f5;
+  border-top: 4px solid #aaa9ad;
+}
+
+.gold-card {
+  background-color: #fff8e1;
+  border-top: 4px solid #F0C040;
+}
+
+.membership-card h3 {
+  color: #003366;
+  font-family: 'Merriweather', serif;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.membership-card p {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 0.3rem;
+}
+
+.price {
+  font-weight: bold !important;
+  color: #003366 !important;
+  font-size: 0.9rem !important;
+}
+
+.info-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  background-color: #003366;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.info-link:hover {
+  background-color: #F0C040;
+  color: #003366;
+}
+
+/* MODAL */
+dialog {
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 2rem;
+  background-color: white;
+  box-shadow: 0 0 3rem #777;
+  width: 90%;
+  max-width: 500px;
+}
+
+::backdrop {
+  background-color: rgba(0,0,0,0.5);
+}
+
+dialog h2 {
+  color: #003366;
+  font-family: 'Merriweather', serif;
+  margin-bottom: 1rem;
+}
+
+dialog ul {
+  padding-left: 1.5rem;
+}
+
+dialog ul li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.close-modal {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+}
+
+/* THANK YOU PAGE */
+.thankyou-section {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  text-align: center;
+}
+
+.thankyou-section h1 {
+  font-family: 'Merriweather', serif;
+  color: #003366;
+  margin-bottom: 1rem;
+}
+
+.thankyou-section p {
+  margin-bottom: 1.5rem;
+  color: #666;
+}
+
+.application-summary {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.application-summary p {
+  margin-bottom: 0.5rem;
+  color: #333;
+}

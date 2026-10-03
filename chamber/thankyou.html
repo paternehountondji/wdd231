@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thank you for joining the Lokossa Chamber of Commerce.">
+  <meta name="author" content="Paterne Hountondji">
+  <link rel="icon" href="images/favicon.ico">
+  <title>Thank You | Lokossa Chamber of Commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <script src="scripts/directory.js" defer></script>
+  <script src="scripts/thankyou.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Lokossa Chamber of Commerce Logo" width="60" height="60">
+    <div class="header-text">
+      <span class="site-title">Lokossa Chamber of Commerce</span>
+      <span class="site-subtitle">Benin, West Africa</span>
+    </div>
+    <button id="nav-button" class="hamburger" aria-label="navigation"></button>
+  </header>
+
+  <nav id="nav-bar" class="navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="directory.html">Directory</a></li>
+      <li class="current"><a href="join.html">Join</a></li>
+      <li><a href="discover.html">Discover</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="thankyou-section">
+      <h1>Thank You for Joining!</h1>
+      <p>We are excited to welcome you to the Lokossa Chamber of Commerce. Here is a summary of your application:</p>
+
+      <div class="application-summary">
+        <p><strong>First Name:</strong> <span id="firstName"></span></p>
+        <p><strong>Last Name:</strong> <span id="lastName"></span></p>
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Mobile Phone:</strong> <span id="phone"></span></p>
+        <p><strong>Business Name:</strong> <span id="business"></span></p>
+        <p><strong>Date Applied:</strong> <span id="timestamp"></span></p>
+      </div>
+
+      <a href="index.html" class="cta-button">Back to Home</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <p>Lokossa Chamber of Commerce</p>
+      <p>Lokossa, Mono, Benin</p>
+      <p>contact@lokossachamber.bj</p>
+    </div>
+    <div class="footer-dev">
+      <p>Paterne Hountondji | WDD 231</p>
+      <p id="lastModified"></p>
+    </div>
+    <p>&copy;<span id="currentYear"></span> Lokossa Chamber of Commerce</p>
+  </footer>
+</body>
+</html>
