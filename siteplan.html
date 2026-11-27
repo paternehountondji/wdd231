@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMART HOUSE - Site Plan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #003366;
+      --accent: #F0C040;
+      --light: #F5F5F5;
+      --dark: #222222;
+      --white: #FFFFFF;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: var(--white);
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background-color: var(--white);
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--primary);
+      border-left: 5px solid var(--accent);
+      padding-left: 0.8rem;
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+    }
+
+    p {
+      margin-bottom: 0.8rem;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+      margin-bottom: 0.8rem;
+    }
+
+    ul li {
+      margin-bottom: 0.4rem;
+    }
+
+    /* COLOR SCHEME */
+    .color-swatches {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .swatch {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .swatch-box {
+      width: 100px;
+      height: 60px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .swatch span {
+      font-size: 0.8rem;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    /* TYPOGRAPHY */
+    .font-example {
+      background-color: var(--light);
+      padding: 1rem;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+    }
+
+    .font-example h3 {
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .font-montserrat {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.5rem;
+      color: var(--primary);
+    }
+
+    .font-opensans {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 1rem;
+      color: var(--dark);
+    }
+
+    /* WIREFRAME */
+    .wireframe-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+
+    .wireframe {
+      border: 2px solid #333;
+      background-color: #fff;
+      padding: 0.5rem;
+    }
+
+    .wireframe h3 {
+      text-align: center;
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+      color: #555;
+      text-transform: uppercase;
+    }
+
+    /* Mobile wireframe */
+    .wf-mobile {
+      width: 200px;
+    }
+
+    .wf-mobile .wf-header {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 0.4rem;
+      font-size: 0.7rem;
+    }
+
+    .wf-mobile .wf-nav {
+      background-color: #666;
+      text-align: center;
+      padding: 0.3rem;
+      font-size: 0.6rem;
+      color: white;
+    }
+
+    .wf-mobile .wf-hero {
+      background-color: #bbb;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      color: #333;
+    }
+
+    .wf-mobile .wf-section {
+      border: 1px dashed #999;
+      margin: 0.3rem 0;
+      padding: 0.3rem;
+      font-size: 0.6rem;
+      text-align: center;
+      color: #555;
+    }
+
+    .wf-mobile .wf-footer {
+      background-color: #444;
+      color: white;
+      text-align: center;
+      padding: 0.3rem;
+      font-size: 0.6rem;
+    }
+
+    /* Desktop wireframe */
+    .wf-desktop {
+      width: 400px;
+    }
+
+    .wf-desktop .wf-header {
+      background-color: #333;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.4rem 0.8rem;
+      font-size: 0.7rem;
+    }
+
+    .wf-desktop .wf-hero {
+      background-color: #bbb;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      color: #333;
+    }
+
+    .wf-desktop .wf-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.3rem;
+      padding: 0.3rem;
+    }
+
+    .wf-desktop .wf-card {
+      border: 1px dashed #999;
+      padding: 0.4rem;
+      font-size: 0.6rem;
+      text-align: center;
+      color: #555;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .wf-desktop .wf-footer {
+      background-color: #444;
+      color: white;
+      text-align: center;
+      padding: 0.4rem;
+      font-size: 0.65rem;
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: var(--white);
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+    }
+
+    footer span {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SMART HOUSE</h1>
+  <p>Individual Website Project — Site Plan | WDD 231 | Paterne Hountondji</p>
+</header>
+
+<main>
+
+  <!-- SITE NAME -->
+  <section>
+    <h2>Site Name</h2>
+    <p><strong>SMART HOUSE</strong></p>
+    <p>This name represents a modern technology and accessories retail business based in Lokossa, Benin, West Africa. The name "SMART HOUSE" evokes innovation, intelligence, and a wide range of smart products including phone accessories, Bluetooth devices, perfumes, and small electronics.</p>
+    <p><em>Optional domain: smart-house.bj</em></p>
+  </section>
+
+  <!-- SITE PURPOSE -->
+  <section>
+    <h2>Site Purpose</h2>
+    <p>The SMART HOUSE website provides an online showcase for the business's products and services. It allows customers in Lokossa and throughout Benin to:</p>
+    <ul>
+      <li>Browse available technology products and accessories</li>
+      <li>View product details, pricing, and categories</li>
+      <li>Contact the store for orders and inquiries</li>
+      <li>Learn about the business and its mission</li>
+    </ul>
+    <p>The site also demonstrates the owner's web development skills as part of the BYU-Idaho WDD 231 course.</p>
+  </section>
+
+  <!-- SCENARIOS -->
+  <section>
+    <h2>Scenarios</h2>
+    <p>The following questions represent typical visitors to the SMART HOUSE website:</p>
+    <ul>
+      <li>What types of phone accessories does SMART HOUSE sell and what are the prices?</li>
+      <li>How can I contact SMART HOUSE to place an order or ask about a product?</li>
+      <li>Does SMART HOUSE sell Bluetooth speakers and headphones?</li>
+      <li>Where is SMART HOUSE located and what are the business hours?</li>
+    </ul>
+  </section>
+
+  <!-- COLOR SCHEME -->
+  <section>
+    <h2>Color Scheme</h2>
+    <p>The color palette reflects trust, professionalism, and energy — appropriate for a modern tech retail store.</p>
+    <div class="color-swatches">
+      <div class="swatch">
+        <div class="swatch-box" style="background-color: #003366;"></div>
+        <span>#003366<br>Navy Blue<br><em>Header, Footer, Headings</em></span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-box" style="background-color: #F0C040;"></div>
+        <span>#F0C040<br>Golden Yellow<br><em>Accents, Buttons, Highlights</em></span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-box" style="background-color: #F5F5F5;"></div>
+        <span>#F5F5F5<br>Light Gray<br><em>Page Background</em></span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-box" style="background-color: #222222;"></div>
+        <span>#222222<br>Dark Charcoal<br><em>Body Text</em></span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-box" style="background-color: #FFFFFF; border: 1px solid #ccc;"></div>
+        <span>#FFFFFF<br>White<br><em>Cards, Sections</em></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TYPOGRAPHY -->
+  <section>
+    <h2>Typography</h2>
+    <p>Two Google Fonts are used for a clean, modern, and professional appearance:</p>
+
+    <div class="font-example">
+      <h3>Font 1 — Montserrat (Headings)</h3>
+      <p class="font-montserrat">SMART HOUSE — Innovation at Your Fingertips</p>
+      <p><small>Used for: H1, H2, H3, navigation links, button labels</small></p>
+    </div>
+
+    <div class="font-example">
+      <h3>Font 2 — Open Sans (Body Text)</h3>
+      <p class="font-opensans">Welcome to SMART HOUSE, your trusted source for quality technology products and accessories in Lokossa, Benin. We offer a wide range of items to meet your daily tech needs.</p>
+      <p><small>Used for: paragraphs, descriptions, labels, footer text</small></p>
+    </div>
+  </section>
+
+  <!-- WIREFRAME -->
+  <section>
+    <h2>Wireframe</h2>
+    <p>The following wireframes show the planned layout for the SMART HOUSE home page on small (mobile) and large (desktop) screens.</p>
+
+    <div class="wireframe-container">
+
+      <!-- Mobile -->
+      <div class="wireframe wf-mobile">
+        <h3>Mobile View</h3>
+        <div class="wf-header">☰ SMART HOUSE</div>
+        <div class="wf-nav">[Nav Menu - Hidden]</div>
+        <div class="wf-hero">[Hero Image + CTA Button]</div>
+        <div class="wf-section">[Featured Products - 1 col]</div>
+        <div class="wf-section">[Product 1]</div>
+        <div class="wf-section">[Product 2]</div>
+        <div class="wf-section">[Product 3]</div>
+        <div class="wf-section">[Contact Info]</div>
+        <div class="wf-footer">Footer</div>
+      </div>
+
+      <!-- Desktop -->
+      <div class="wireframe wf-desktop">
+        <h3>Desktop View</h3>
+        <div class="wf-header">
+          <span>SMART HOUSE</span>
+          <span>Home | Products | Contact</span>
+        </div>
+        <div class="wf-hero">[Hero Banner — Full Width with CTA]</div>
+        <div class="wf-grid">
+          <div class="wf-card">Product 1</div>
+          <div class="wf-card">Product 2</div>
+          <div class="wf-card">Product 3</div>
+          <div class="wf-card">Product 4</div>
+          <div class="wf-card">Product 5</div>
+          <div class="wf-card">Product 6</div>
+        </div>
+        <div class="wf-footer">Footer — Contact | Social | Copyright</div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; <span id="year"></span> <span>SMART HOUSE</span> — Paterne Hountondji | WDD 231</p>
+</footer>
+
+<script>
+  document.querySelector('#year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
