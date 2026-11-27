@@ -733,3 +733,106 @@ dialog ul li {
   margin-bottom: 0.5rem;
   color: #333;
 }
+/* DISCOVER PAGE */
+.discover-main {
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.discover-main h1 {
+  font-family: 'Merriweather', serif;
+  color: #003366;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.discover-intro {
+  text-align: center;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+/* Visit message */
+.visit-message {
+  background-color: #003366;
+  color: #F0C040;
+  text-align: center;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+/* Discover grid - small screen */
+.discover-grid {
+  display: grid;
+  grid-template-areas:
+    "place1"
+    "place2"
+    "place3"
+    "place4"
+    "place5"
+    "place6"
+    "place7"
+    "place8";
+  gap: 1rem;
+}
+
+.discover-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.discover-card h2 {
+  font-family: 'Merriweather', serif;
+  color: #003366;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.discover-card figure {
+  margin: 0 0 0.5rem 0;
+}
+
+.discover-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.discover-card address {
+  font-style: italic;
+  color: #888;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.discover-card p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 0.8rem;
+}
+
+.discover-card button {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.85rem;
+  transition: background-color 0.3s;
+}
+
+.discover-card button:hover {
+  background-color: #F0C040;
+  color: #003366;
+}
