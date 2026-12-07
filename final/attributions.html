@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attributions | SMART HOUSE</title>
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img src="images/logo.webp" alt="SMART HOUSE Logo">
+    <h1>SMART HOUSE</h1>
+    <button id="hamburger-btn" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+  <nav class="hidden">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+    <a href="attributions.html" class="active">Attributions</a>
+  </nav>
+  <main>
+    <h2>Attributions</h2>
+    <p>The following resources were used in the creation of this website.</p>
+
+    <section>
+      <h3>Images</h3>
+      <ul>
+        <li>All product and hero images sourced from <a href="https://www.pexels.com" target="_blank">Pexels.com</a> — free to use license</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Fonts</h3>
+      <ul>
+        <li><a href="https://fonts.google.com/specimen/Montserrat" target="_blank">Montserrat</a> — Google Fonts</li>
+        <li><a href="https://fonts.google.com/specimen/Open+Sans" target="_blank">Open Sans</a> — Google Fonts</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Tools & Technologies</h3>
+      <ul>
+        <li>HTML5, CSS3, JavaScript</li>
+        <li>Visual Studio Code</li>
+        <li>GitHub Pages for hosting</li>
+        <li><a href="https://squoosh.app" target="_blank">Squoosh</a> — image optimization</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Course</h3>
+      <ul>
+        <li>WDD 231 — Web Frontend Development I, BYU-Idaho</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>SMART HOUSE &copy; <span id="year"></span> | Lokossa, Benin</p>
+    <p><a href="attributions.html">Attributions</a></p>
+  </footer>
+  <script>
+    document.querySelector('#year').textContent = new Date().getFullYear();
+    const hamburger = document.querySelector('#hamburger-btn');
+    const nav = document.querySelector('nav');
+    hamburger.addEventListener('click', () => nav.classList.toggle('hidden'));
+  </script>
+</body>
+</html>

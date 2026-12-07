@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact SMART HOUSE - Get in touch with us for phone accessories, electronics and perfumes in Lokossa, Benin.">
+  <title>Contact | SMART HOUSE</title>
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+  <div class="header-brand">
+    <img src="images/logo.png" alt="SMART HOUSE Logo" width="60" height="60">
+    <div>
+      <span class="site-title">SMART HOUSE</span>
+      <span class="site-subtitle">Technology & Accessories</span>
+    </div>
+  </div>
+  <button id="nav-button" class="hamburger" aria-label="Toggle navigation">&#9776;</button>
+</header>
+
+<nav id="nav-bar" class="navigation">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li class="current"><a href="contact.html">Contact</a></li>
+    <li><a href="attributions.html">Attributions</a></li>
+  </ul>
+</nav>
+  <main>
+    <h2>Contact Us</h2>
+    <p>Have a question or want to place an order? Fill out the form below.</p>
+    <form action="thankyou.html" method="get">
+      <div>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+      </div>
+      <div>
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" placeholder="+229 00 00 00 00">
+      </div>
+      <div class="full-width">
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject">
+          <option value="order">Place an Order</option>
+          <option value="info">Product Information</option>
+          <option value="support">Customer Support</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="full-width">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+      <div class="full-width">
+        <button type="submit">Send Message</button>
+      </div>
+    </form>
+  </main>
+  <footer>
+    <p>SMART HOUSE &copy; <span id="year"></span> | Lokossa, Benin</p>
+    <p><a href="attributions.html">Attributions</a></p>
+  </footer>
+  <script src="scripts/contact.js" defer></script>
+</body>
+</html>
